@@ -37,7 +37,7 @@
 
 | 版本 | 说明 | 链接 |
 |------|------|------|
-| **v2.5**（最新 Release） | 全屏看图器（缩放/翻页/旋转/存相册）+ 加密与哈希 + 本地 CBZ 阅读 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.5) |
+| **v2.5**（最新 Release） | 相对 v2.2 的大版本更新：看图器、加密与哈希、CBZ 阅读、在线影视/投屏/IPTV、网盘解析、云枢、视频工具箱、八字与白噪音 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.5) |
 | v2.2 | 局域网快传重整（mTLS+断点续传V1）+ 音乐链路整改 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.2) |
 | v2.1 | 音乐深度优化 + 通知栏升级 + 性能优化 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.1) |
 | v2.0 | 多音源并发 + 高品质下载内嵌封面歌词 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.0) |
