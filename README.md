@@ -37,19 +37,19 @@
 
 | 版本 | 说明 | 链接 |
 |------|------|------|
-| **v2.8**（最新 Release） | 全屏看图器（缩放/翻页/旋转/存相册）+ 加密与哈希 + 本地 CBZ 阅读 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.8) |
+| **v2.5**（最新 Release） | 全屏看图器（缩放/翻页/旋转/存相册）+ 加密与哈希 + 本地 CBZ 阅读 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.5) |
 | v2.2 | 局域网快传重整（mTLS+断点续传V1）+ 音乐链路整改 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.2) |
 | v2.1 | 音乐深度优化 + 通知栏升级 + 性能优化 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.1) |
 | v2.0 | 多音源并发 + 高品质下载内嵌封面歌词 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.0) |
 | v1.0 | 初版：工具集 + 原子组件 | [GitHub Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v1.0) |
 
-- **直接下载 APK**（v2.8，按架构选一个）
-  - ARM64 手机：`qingfeng-kit-v2.8-arm64-v8a.apk`（166 MB）
-    https://github.com/qingfengOfficial/qingfeng-kit/releases/download/v2.8/qingfeng-kit-v2.8-arm64-v8a.apk
-  - 不确定架构：`qingfeng-kit-v2.8-universal.apk`（225 MB）
-    https://github.com/qingfengOfficial/qingfeng-kit/releases/download/v2.8/qingfeng-kit-v2.8-universal.apk
-  - 模拟器 / x86：`qingfeng-kit-v2.8-x86_64.apk`（173 MB）
-    https://github.com/qingfengOfficial/qingfeng-kit/releases/download/v2.8/qingfeng-kit-v2.8-x86_64.apk
+- **直接下载 APK**（v2.5，按架构选一个）
+  - ARM64 手机：`qingfeng-kit-v2.5-arm64-v8a.apk`（166 MB）
+    https://github.com/qingfengOfficial/qingfeng-kit/releases/download/v2.5/qingfeng-kit-v2.5-arm64-v8a.apk
+  - 不确定架构：`qingfeng-kit-v2.5-universal.apk`（225 MB）
+    https://github.com/qingfengOfficial/qingfeng-kit/releases/download/v2.5/qingfeng-kit-v2.5-universal.apk
+  - 模拟器 / x86：`qingfeng-kit-v2.5-x86_64.apk`（173 MB）
+    https://github.com/qingfengOfficial/qingfeng-kit/releases/download/v2.5/qingfeng-kit-v2.5-x86_64.apk
 - **源码包**：按版发布（已剔除 `keystore` / `local.properties` 等敏感文件；v2.2 未附带源码包）
 - 安装后进入 App，`设置 → 检查更新` 可手动校验版本
 
@@ -76,7 +76,7 @@ export JAVA_HOME=<你的 JDK 17 路径>
 
 ## 📜 版本历史
 
-- **v2.8**（2026-12-14）：全屏看图器（双指缩放 / 同目录翻页 / 旋转 / 图片信息 / 存相册 / 失败提示）、文件浏览真实缩略图、SVG 与系统 ImageDecoder；加密与哈希（五种算法文本加解密、QFF1 分块文件加解密、摘要与哈希识别）；本地 CBZ 漫画阅读
+- **v2.5**（2026-12-14）：全屏看图器（双指缩放 / 同目录翻页 / 旋转 / 图片信息 / 存相册 / 失败提示）、文件浏览真实缩略图、SVG 与系统 ImageDecoder；加密与哈希（五种算法文本加解密、QFF1 分块文件加解密、摘要与哈希识别）；本地 CBZ 漫画阅读
 - **v2.2**（2026-11-08）：局域网快传重整（mTLS 独立入口 + 连接限流 + 传输提速 + 断点续传 V1）、音乐链路整改（Trace ID/安全续播/来源调度）、播放队列确认、视频客户端、书源增强
 - **v2.1**（2026-10-06）：音乐模块深度优化（智能省流/播放加速/自动换源/下载队列/歌词持久化）、通知栏升级（封面+线控）、性能优化、动画增强、启动更新检查
 - **v2.0**（2026-10-05）：多音源并发取链、高品质下载（内嵌封面歌词）、发现页搜索、红外 NEC 真实帧、坏码库自动升级
